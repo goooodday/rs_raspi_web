@@ -1,0 +1,16 @@
+[package]
+name = "rs_raspi_web"
+version = "0.1.0"
+edition = "2021"
+authors = ["Developer <developer@example.com>"]
+description = "Beautiful Rust web application optimized for Raspberry Pi"
+license = "MIT"
+repository = "https://github.com/USERNAME/rs_raspi_web"
+keywords = ["raspberry-pi", "web", "rust", "axum", "arm64"]
+categories = ["web-programming::http-server"]
+
+[dependencies]
+axum = "0.8.4"
+tokio = { version = "1.0", features = ["rt-multi-thread", "net", "macros"] }
+tower = "0.5.2"
+tower-http = { version = "0.6.6", features = ["fs"] }
